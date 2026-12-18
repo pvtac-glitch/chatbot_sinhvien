@@ -33,8 +33,8 @@ MENU_OPTIONS = {
     "Công tác Xã hội - Đoàn - Hội - Thể thao": "CONGTACXAHOI",
     "Tuyển sinh 2027": "TUYENSINH",
     "Vấn đề được quan tâm": "HOIDAPNHANH",
-    "Sự kiện đang diễn ra": "HOATDONGTRONGTUAN"
-    "lịch thi HK 1, năm học 2026-2027": "LICHTHI"
+    "Sự kiện đang diễn ra": "HOATDONGTRONGTUAN",
+    "Lịch thi HK 1 - năm học 2026-2027": "LICHTHI"
 }
 
 # Hàm tối ưu hóa việc đọc dữ liệu theo từng sheet và lưu vào cache
